@@ -41,7 +41,7 @@ defmodule JidoMcp.MixProject do
       {:jido, "~> 2.4"},
       {:ex_mcp, "~> 1.0"},
       {:jason, "~> 1.4"},
-      {:zoi, "~> 0.18.11"},
+      {:zoi, "~> 0.20.1"},
       {:jsv, "~> 0.19"},
       {:git_ops, "~> 2.10", only: :dev, runtime: false},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
